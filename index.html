@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerse website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <!--font awesome cdn-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    
+    <!--header section starts here-->
+    <header>
+        <section class="navbar">
+           
+            <div class="header-icon">
+                <i class="fa-solid fa-microchip"></i>
+                <h3>Gadget<span>Nest</span></h3>
+            </div>
+            <div class="menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <nav class="nav-class">
+                <ul class="ul-style">
+                    <li class="list"><a href="index.html">Home</a></li>
+                    <li class="list"><a href="product.html">Product</a></li>
+                   <li class="list"><a href="#">Contact</a></li>
+                   <li class="list"><a href="cart.html">Shop</a></li> 
+                </ul>
+            </nav>
+            <div class="cart-icons">
+
+           <i class=" nav-cart fas fa-shopping-cart">
+            <span class="cart-count calc"></span>
+           </i>
+            <i class=" nav-heart fas fa-heart">
+                <span class="heart-count calc"></span>
+            </i>
+            </div>
+    
+     <!--heart icon container section starts-->
+      
+     <div class="heart-container display">
+      
+     </div>
+     
+    </section>
+    </header>
+     <!--heart icon container section ends-->
+
+    <!--header section ends here-->
+
+    <!--hero section starts here-->
+    <section id="hero-section">
+        <div class="hero-container">
+      <div class="left-side">
+      <h2>Upgrade Your Tech Lifestyle</h2>
+      <h4>Shop the latest smartphones, laptops, smart gadgets, and accessories—all in one place.</br>
+         Premium quality,
+         great prices, and fast delivery.</h4>
+         </div>
+         <div class="hero-button-div">
+             <button class="btn">Shop now</button>
+             <button class="btn">View Offers</button>
+         </div>
+     
+      </div>
+      <!-- <div class="right-side">
+     <img  class="banner-img" src="gadjet-img2.png">
+      </div> -->
+    </section>
+    <!--hero section ends here-->
+    
+
+    <!--category section starts here-->
+     <section id="category-section">
+         <h2>Shop by Category</h2>
+         <div class="category-container">
+         <div class="category-card" data-category="smartphones"  >
+           <div class="mobiles">
+           <img src="mobiles.jpg" alt="mobile-image" class="img" />
+          <h5>Mobiles</h5>
+          </div> 
+         </div>
+
+
+ <div class="category-card"   data-category="laptops" >
+           <div class="laptops">
+             <img src="laptops.jpg" alt="laptop-image" class="img" />
+            <h5>Laptops</h5>
+          </div> 
+         </div>
+
+
+ <div class="category-card"    data-category="tablets"   >
+           <div class="tablets">
+             <image src="tablets.jpg" alt="tablets-image" class="img" />
+            <h5>Tablets</h5>
+          </div> 
+         </div>
+
+
+
+ <div class="category-card"  data-category="mens-watches"  >
+           <div class="accessories">
+             <img src="accessories.jpg" alt="accessories-image" class="img" />
+              <h5>accessories</h5>
+          </div> 
+         </div>
+
+
+ <div class="category-card"   data-category="mobile-accessories"   >
+           <div class="others">
+             <img src="cameras.jpg" alt="camera-image" class="img" />
+          <h5>others</h5>
+          </div> 
+         </div>
+
+
+         </div>
+    </section>
+    <!--category section ends here-->
+
+
+    <!--popular product section starts here-->
+
+    <section id="popular-section">
+        <h3>Best selling Products</h3>
+        <div class="product-container container">
+        
+        </div>
+    </section>
+
+    <!--popular product section ends here-->
+
+    <!--offer section starts here-->
+
+    <section id="offer-section">
+      <div class="offer-container">
+            <div class="offer-text">
+            <h2>Big Savings on Your Favorite Gadgets! </h2>
+            <p class="offer-para">Discover amazing deals on your favorite gadgets.
+                 Get the latest smartphones, laptops, and accessories at special prices.
+                 Don't miss out on these limited-time offersDiscover
+                  incredible deals on the latest technology and upgrade your everyday
+                   life with our amazing collection of gadgets. !</p>
+            <button class="btn offer-btn">Explore Offers</button>
+            </div>
+          
+      
+       </div>
+      
+    </section>
+
+    <!--offer section ends here-->
+
+
+     <!--contact section starts here-->
+
+   <section id="contact-section">
+        <div class="contact-container">
+      <form>
+        <div>
+           <label for="name">Name:</label>
+         <input type="text" id="name" name="name" placeholder="Enter your name">  
+        </div>
+       <div>
+         <label for="email">Email:</label>
+         <input type="text" id="email" name="email" placeholder="Enter your email">
+       </div>
+       <div>
+         <label for="subject">Subject:</label>
+         <input type="text" id="subject" name="subject" placeholder="Enter subject">
+       </div>
+       <div class="text-div">
+          <label for="message">Message:</label>
+    <textarea id="message" name="message" rows="5"
+     placeholder="Write your message..."></textarea> 
+       </div>
+    <div class="submit-div">
+        <button id="submit-btn">Submit</button> 
+    </div>
+ 
+    </form>
+            
+        </div>
+    </section>
+
+     <!--contact section ends here-->
+
+<!--footer section starts here-->
+
+
+<footer>
+  <div class="footer-container">
+
+   
+    <div class="follow-us">
+      <h3>Follow Us</h3>
+      <p>Stay connected with us and get the latest updates.</p>
+    </div>
+
+   
+    <div class="quick-links">
+      <h3>Quick Links</h3>
+      <a href="#hero-section">Home</a>
+      <a href="#contact-section">Contact</a>
+        <a href="#popular-section">Shop</a>
+    </div>
+
+  
+    <div class="footer-links">
+      <h3>Follow Us On</h3>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="copyright">
+    <p>&copy; 2026 GadgetNest. All Rights Reserved.</p>
+  </div>
+</footer>
+
+
+<!--footer section ends here-->
+    <script src="index.js"></script>
+</body>
+</html>
